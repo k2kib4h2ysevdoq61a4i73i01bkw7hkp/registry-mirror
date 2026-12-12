@@ -2,16 +2,16 @@
   "destination": "ghcr.io/k2kib4h2ysevdoq61a4i73i01bkw7hkp/mihomo",
   "source": "docker.io/metacubex/mihomo",
   "tags": {
-    "v1.19.34": {
-      "destination_digest": "sha256:4c2495d705f152897a58eac410350f243835fd01ce2fe44949a571faa824d532",
+    "v1.19.35": {
+      "destination_digest": "sha256:7f176a7a6d3f7b6a96aef3c3c811962c58e95e2508f30f6d5fc4a1d9f5936c40",
       "platforms": [
         "linux/386",
         "linux/amd64",
         "linux/arm/v7",
         "linux/arm64"
       ],
-      "source_digest": "sha256:4c2495d705f152897a58eac410350f243835fd01ce2fe44949a571faa824d532",
-      "synced_at": "2026-11-11T11:00:51Z"
+      "source_digest": "sha256:7f176a7a6d3f7b6a96aef3c3c811962c58e95e2508f30f6d5fc4a1d9f5936c40",
+      "synced_at": "2026-12-12T18:17:40Z"
     }
   }
 }
